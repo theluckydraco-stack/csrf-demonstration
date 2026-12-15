@@ -1,0 +1,32 @@
+COMM047 Exercise 3.2 — Start the demonstration
+
+I recommend reading README (recommended).pdf or README (recommended).html to view the screenshots and
+illustrations more clearly. Both versions contain the images directly.
+README.md remains the editable source; some preview apps block its pictures.
+
+Extract the whole ZIP to a writable folder. PHP and SQLite support are
+included for the supported systems listed in the guide.
+
+Windows: double-click Start Windows.cmd
+macOS: double-click Start macOS.command
+Linux: run Start Linux.sh, or use sh "Start Linux.sh" in this folder.
+
+First choose Website A's mode: 1 Vulnerable or 2 Protected.
+Then choose the default-browser page: 1 Website A, 2 Website B, 3 Both.
+Both servers always start; the second choice only selects the opened pages.
+Keep the launcher window open. Enter stops both servers.
+
+A: http://127.0.0.1:8000/account/
+B: http://127.0.0.1:8001/
+Username: alice
+Password: LabOnly-47!
+
+On macOS, Terminal may need Documents access if the project is stored there.
+Allow that folder access, or move the project directly into the home folder,
+outside Documents/Desktop/Downloads. Full Disk Access is not required.
+If previously denied: System Settings > Privacy & Security > Files & Folders
+> Terminal. The guide explains executable warnings and supported platforms.
+
+If port 8000/8001 is unavailable, stop the existing server in its own window
+(Enter for this launcher, Ctrl+C for a manual PHP server), then relaunch.
+Each computer runs its own copy. My machine does not need to remain online.
